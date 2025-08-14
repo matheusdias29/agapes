@@ -6,6 +6,7 @@ import Novasvendas from './telas/novavenda';
 import Vendas from './telas/vendas';
 import Clientes from './telas/clientes';
 import ComprasPorCategoria from './telas/vendascatergorias';
+import FinancasScreen from './telas/FinancasScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -24,6 +25,7 @@ export default function App() {
         <Stack.Screen name="Vendas" component={Vendas} />
         <Stack.Screen name="Clientes" component={Clientes} />
         <Stack.Screen name="ComprasPorCategoria" component={ComprasPorCategoria} />
+        <Stack.Screen name="FinancasScreen" component={FinancasScreen} />
       </Stack.Navigator>
     </NavigationContainer>
   );

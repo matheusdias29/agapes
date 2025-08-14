@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "my-new-project",
-    "slug": "my-new-project",
-    "version": "1.0.0",
+    "name": "agapes",
+    "slug": "agapes",
+    "version": "2.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/logo.jpeg",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
@@ -20,14 +20,16 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.matheusdias29.mynewproject",
+      "usesCleartextTraffic": true
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "extra": {
       "eas": {
-        "projectId": "d8d2b6e5-4061-493d-b100-ea34eef42796"
+        "projectId": "dcc1d3d2-f62d-4250-b251-1cab8a67b6e6"
       }
     }
   }

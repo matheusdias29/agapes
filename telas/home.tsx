@@ -3,17 +3,17 @@ import {
   View,
   Text,
   StyleSheet,
-  Image,
   TouchableOpacity,
 } from 'react-native';
 import { NavigationProp } from '@react-navigation/native';
+import Icon from 'react-native-vector-icons/FontAwesome';
 
 type RootStackParamList = {
   Home: undefined;
   Novasvendas: undefined;
   Vendas: undefined;
   Clientes: undefined;
-  camamesaebanho: undefined;
+  FinancasScreen: undefined;
 };
 
 type HomeScreenProps = {
@@ -23,29 +23,41 @@ type HomeScreenProps = {
 const HomeScreen = ({ navigation }: HomeScreenProps) => {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Gestão de Loja</Text>
-      <Image source={require('./logo.jpeg')} style={styles.logo} />
+      <Text style={styles.title}>Bem vindo de volta!</Text>
 
-      <TouchableOpacity
-        style={styles.button}
-        onPress={() => navigation.navigate('Novasvendas')}
-      >
-        <Text style={styles.buttonText}>Nova Venda</Text>
-      </TouchableOpacity>
+      <View style={styles.buttonGrid}>
+        <TouchableOpacity
+          style={styles.squareButton}
+          onPress={() => navigation.navigate('Novasvendas')}
+        >
+          <Icon name="shopping-cart" size={40} color="#000" />
+          <Text style={styles.buttonLabel}>Nova Venda</Text>
+        </TouchableOpacity>
 
-      <TouchableOpacity
-        style={styles.button}
-        onPress={() => navigation.navigate('Vendas')}
-      >
-        <Text style={styles.buttonText}>Vendas</Text>
-      </TouchableOpacity>
+        <TouchableOpacity
+          style={styles.squareButton}
+          onPress={() => navigation.navigate('Vendas')}
+        >
+          <Icon name="list-alt" size={40} color="#000" />
+          <Text style={styles.buttonLabel}>Vendas</Text>
+        </TouchableOpacity>
 
-      <TouchableOpacity
-        style={styles.button}
-        onPress={() => navigation.navigate('Clientes')}
-      >
-        <Text style={styles.buttonText}>Clientes</Text>
-      </TouchableOpacity>
+        <TouchableOpacity
+          style={styles.squareButton}
+          onPress={() => navigation.navigate('Clientes')}
+        >
+          <Icon name="users" size={40} color="#000" />
+          <Text style={styles.buttonLabel}>Clientes</Text>
+        </TouchableOpacity>
+
+        <TouchableOpacity
+          style={styles.squareButton}
+          onPress={() => navigation.navigate('FinancasScreen')}
+        >
+          <Icon name="line-chart" size={40} color="#000" />
+          <Text style={styles.buttonLabel}>Finanças</Text>
+        </TouchableOpacity>
+      </View>
     </View>
   );
 };
@@ -53,40 +65,44 @@ const HomeScreen = ({ navigation }: HomeScreenProps) => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent: 'flex-start',
+    paddingTop: 100,
     alignItems: 'center',
-    paddingTop: 150,
-    backgroundColor: '#f0f8ff',
-    gap: 20,
+    backgroundColor: '#FEF6E9',
   },
   title: {
     fontSize: 26,
     fontWeight: 'bold',
     color: '#333',
-    marginBottom: 10,
-  },
-  logo: {
-    width: 150,
-    height: 150,
     marginBottom: 30,
   },
-  button: {
-    backgroundColor: '#007BFF',
-    paddingVertical: 15,
-    paddingHorizontal: 40,
-    borderRadius: 12,
-    width: '80%',
-    alignItems: 'center',
-    elevation: 3, // Sombra no Android
-    shadowColor: '#000', // Sombra no iOS
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.25,
-    shadowRadius: 3.84,
+  buttonGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'center',
+    gap: 20,
+    rowGap: 20,
   },
-  buttonText: {
-    color: '#fff',
-    fontSize: 18,
+  squareButton: {
+    width: 140,
+    height: 140,
+    backgroundColor: '#fdd4e6',
+    borderRadius: 16,
+    alignItems: 'center',
+    justifyContent: 'center',
+    padding: 10,
+    margin: 10,
+    elevation: 3,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.3,
+    shadowRadius: 4,
+  },
+  buttonLabel: {
+    color: '#000',
+    fontSize: 16,
     fontWeight: '600',
+    textAlign: 'center',
+    marginTop: 10,
   },
 });
 
