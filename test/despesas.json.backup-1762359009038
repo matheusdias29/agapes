@@ -1,0 +1,482 @@
+[
+  {
+    "categoria": "Roupas",
+    "subcategoria": "salario",
+    "titulo": "teste",
+    "valor": 1,
+    "tipoPagamento": "cheque",
+    "dataDespesa": "2025-10-01"
+  },
+  {
+    "categoria": "Eletrônicos",
+    "subcategoria": "fornecedores",
+    "titulo": "teste",
+    "valor": 1,
+    "tipoPagamento": "cheque",
+    "dataDespesa": "2025-10-01"
+  },
+  {
+    "categoria": "Cama, mesa e banho",
+    "subcategoria": "salario",
+    "titulo": "teste",
+    "valor": 1,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-01"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "fornecedores",
+    "titulo": "teste",
+    "valor": 1,
+    "tipoPagamento": "cheque",
+    "dataDespesa": "2025-10-01"
+  },
+  {
+    "categoria": "Eletrônicos",
+    "subcategoria": "salario",
+    "titulo": "teste",
+    "valor": 1,
+    "tipoPagamento": "cheque",
+    "dataDespesa": "2025-10-01"
+  },
+  {
+    "categoria": "Cama, mesa e banho",
+    "subcategoria": "fornecedores",
+    "titulo": "teste",
+    "valor": 1,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-01"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Xerox ",
+    "valor": 10,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-01"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Alimentação ",
+    "valor": 14,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-01"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Alimentação ",
+    "valor": 7,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-02"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "salario",
+    "titulo": "Funcionário Davi ",
+    "valor": 650,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-03"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "salario",
+    "titulo": "Funcionária Ceinha ",
+    "valor": 300,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-03"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "salario",
+    "titulo": "Funcionário Netinho ",
+    "valor": 610,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-03"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "salario",
+    "titulo": "Colaborador Matheus ",
+    "valor": 120,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-03"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Colaborador Arthur",
+    "valor": 70,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-04"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Cartucho ",
+    "valor": 20,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-04"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "fornecedores",
+    "titulo": "Fornecedor ",
+    "valor": 848,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-08"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "despesasFixas",
+    "titulo": "Cartão Inter ",
+    "valor": 1.679,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-08"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "despesasFixas",
+    "titulo": "Cartão Itaú ",
+    "valor": 621,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-08"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "despesasFixas",
+    "titulo": "Cartão Santander ",
+    "valor": 2.37,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-09"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "fornecedores",
+    "titulo": "Cheque Kv",
+    "valor": 660,
+    "tipoPagamento": "cheque",
+    "dataDespesa": "2025-10-09"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "despesasFixas",
+    "titulo": "Conta PJ - Taxa ",
+    "valor": 200,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-09"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "salario",
+    "titulo": "Ceinha ",
+    "valor": 300,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-10"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "fornecedores",
+    "titulo": "Davi ",
+    "valor": 700,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-10"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Papelaria ",
+    "valor": 20,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-11"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Lanche ",
+    "valor": 30,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-11"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Lanche ",
+    "valor": 28,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-11"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "salario",
+    "titulo": "Netinho ",
+    "valor": 610,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-13"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "salario",
+    "titulo": "Colaborador Arthur ",
+    "valor": 70,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-13"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Almoço ",
+    "valor": 50,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-14"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "despesasFixas",
+    "titulo": "Cartão Mercado Pago ",
+    "valor": 1488,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-14"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Comissão Netinho ",
+    "valor": 1.588,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-14"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Lavagem Moto ",
+    "valor": 40,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-15"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "despesasFixas",
+    "titulo": "Cartão Santander ",
+    "valor": 4.167,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-15"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "fornecedores",
+    "titulo": "Cheque Dixie",
+    "valor": 466,
+    "tipoPagamento": "cheque",
+    "dataDespesa": "2025-10-15"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "despesasFixas",
+    "titulo": "Contadora ",
+    "valor": 200,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-15"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "fornecedores",
+    "titulo": "Fornecedor Tênis ",
+    "valor": 409,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-15"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Lanche ",
+    "valor": 21,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-15"
+  },
+  {
+    "categoria": "Eletrônicos",
+    "subcategoria": "fornecedores",
+    "titulo": "Celular ",
+    "valor": 6.49,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-15"
+  },
+  {
+    "categoria": "Eletrônicos",
+    "subcategoria": "extra",
+    "titulo": "Transportadora ",
+    "valor": 150,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-15"
+  },
+  {
+    "categoria": "Eletrônicos",
+    "subcategoria": "extra",
+    "titulo": "Saf",
+    "valor": 41,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-15"
+  },
+  {
+    "categoria": "Cama, mesa e banho",
+    "subcategoria": "fornecedores",
+    "titulo": "Sultan ",
+    "valor": 788,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-08"
+  },
+  {
+    "categoria": "Cama, mesa e banho",
+    "subcategoria": "fornecedores",
+    "titulo": "Sultan ",
+    "valor": 413,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-08"
+  },
+  {
+    "categoria": "Cama, mesa e banho",
+    "subcategoria": "extra",
+    "titulo": "Transportadora ",
+    "valor": 235,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-10"
+  },
+  {
+    "categoria": "Cama, mesa e banho",
+    "subcategoria": "extra",
+    "titulo": "Comissão Netinho ",
+    "valor": 186,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-13"
+  },
+  {
+    "categoria": "Cama, mesa e banho",
+    "subcategoria": "despesasFixas",
+    "titulo": "Contadora ",
+    "valor": 100,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-15"
+  },
+  {
+    "categoria": "Eletrônicos",
+    "subcategoria": "despesasFixas",
+    "titulo": "Aluguel ",
+    "valor": 200,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-17"
+  },
+  {
+    "categoria": "Cama, mesa e banho",
+    "subcategoria": "fornecedores",
+    "titulo": "Sultan ",
+    "valor": 591.85,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-16"
+  },
+  {
+    "categoria": "Cama, mesa e banho",
+    "subcategoria": "fornecedores",
+    "titulo": "Sultan",
+    "valor": 432.92,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-16"
+  },
+  {
+    "categoria": "Cama, mesa e banho",
+    "subcategoria": "fornecedores",
+    "titulo": "Sultan ",
+    "valor": 672.96,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-16"
+  },
+  {
+    "categoria": "Cama, mesa e banho",
+    "subcategoria": "despesasFixas",
+    "titulo": "Aluguel ",
+    "valor": 200,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-17"
+  },
+  {
+    "categoria": "Cama, mesa e banho",
+    "subcategoria": "despesasFixas",
+    "titulo": "Darf",
+    "valor": 67,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-17"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "despesasFixas",
+    "titulo": "Aluguel ",
+    "valor": 200,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-17"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Lavagem Jumpy ",
+    "valor": 25,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-17"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Lanche ",
+    "valor": 5,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-17"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "despesasFixas",
+    "titulo": "Darf ",
+    "valor": 100,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-17"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "salario",
+    "titulo": "Ceinha ",
+    "valor": 300,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-17"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "salario",
+    "titulo": "Davi ",
+    "valor": 700,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-17"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "despesasFixas",
+    "titulo": "Cartão Dourado ",
+    "valor": 551.39,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-17"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "despesasFixas",
+    "titulo": "Cartão Mercado Pago ",
+    "valor": 852.06,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-17"
+  },
+  {
+    "categoria": "Roupas",
+    "subcategoria": "extra",
+    "titulo": "Lanche ",
+    "valor": 11,
+    "tipoPagamento": "pix",
+    "dataDespesa": "2025-10-17"
+  }
+]

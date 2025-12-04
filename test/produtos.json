@@ -1,0 +1,37 @@
+[
+  {
+    "id": "f972bc52-88ca-46ec-8a8d-0a8ead7781d9",
+    "nome": "camisa",
+    "categoria": "Roupas",
+    "quantidade": 10,
+    "foto": null
+  },
+  {
+    "id": "990b4108-397a-46c4-8706-a93c0890dba9",
+    "nome": "test 2",
+    "categoria": "Roupas",
+    "quantidade": 20,
+    "foto": "990b4108-397a-46c4-8706-a93c0890dba9.jpg"
+  },
+  {
+    "id": "89a4b54a-1a50-4406-ae78-1b90fd71968c",
+    "nome": "test",
+    "categoria": "Roupas",
+    "quantidade": 20,
+    "variacoes": [
+      {
+        "nome": "t1",
+        "quantidade": 4,
+        "valor": 50,
+        "ordem": 1
+      },
+      {
+        "nome": "t2",
+        "quantidade": 20,
+        "valor": 50,
+        "ordem": 2
+      }
+    ],
+    "foto": null
+  }
+]

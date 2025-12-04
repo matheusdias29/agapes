@@ -1,0 +1,202 @@
+{
+  "vendas": [
+    {
+      "idCliente": "ce7dac7f-7b13-400f-9f65-cddba54fb475",
+      "nomeCliente": "Lys ",
+      "obsCliente": "(Mãe) ",
+      "categoria": "Roupas",
+      "produto": [
+        "Venda em aberto "
+      ],
+      "valor": "500.00",
+      "valorEntrada": "0",
+      "number": "",
+      "talao": "17879",
+      "parcelas": "4",
+      "vencimento": "2025-09-10",
+      "proxvencimento": "2025-05-10",
+      "valorParcela": 125,
+      "pagoAvista": false,
+      "data": "2025-06-04T17:41:07.193Z",
+      "parcelasDetalhes": [
+        {
+          "numero": 1,
+          "paga": true,
+          "valorParcela": 125,
+          "vencimento": "2025-05-10",
+          "dataPagamento": "2025-06-04"
+        },
+        {
+          "numero": 2,
+          "paga": true,
+          "valorParcela": 125,
+          "vencimento": "2025-06-10",
+          "dataPagamento": "2025-06-16"
+        },
+        {
+          "numero": 3,
+          "paga": true,
+          "valorParcela": 125,
+          "vencimento": "2025-07-10",
+          "dataPagamento": "2025-07-15"
+        },
+        {
+          "numero": 4,
+          "paga": true,
+          "valorParcela": 52,
+          "vencimento": "2025-08-10",
+          "dataPagamento": "2025-08-26"
+        },
+        {
+          "numero": 5,
+          "paga": true,
+          "valorParcela": 73,
+          "vencimento": "2025-10-10",
+          "dataPagamento": "2025-09-13"
+        }
+      ],
+      "atrasado": true,
+      "numero": "208",
+      "finalizada": true,
+      "titulo": "VENDA FINALIZADA "
+    },
+    {
+      "titulo": "VENDA FINALIZADA ",
+      "idCliente": "d6e6965b-a50b-47bb-bd3b-ce1fc2925396",
+      "nomeCliente": "Vera ",
+      "obsCliente": "(Michele) ",
+      "categoria": "Roupas",
+      "produto": [
+        "01 MOCHILA - 130,00"
+      ],
+      "valor": "130.00",
+      "desconto": "0",
+      "valorEntrada": "0",
+      "number": "220",
+      "talao": "18453",
+      "parcelas": "2",
+      "vencimento": "2025-09-10",
+      "proxvencimento": "2025-08-10",
+      "valorParcela": 65,
+      "pagoAvista": false,
+      "data": "2025-07-28",
+      "parcelasDetalhes": [
+        {
+          "numero": 1,
+          "paga": true,
+          "valorParcela": 65,
+          "vencimento": "2025-08-10",
+          "dataPagamento": "2025-08-13"
+        },
+        {
+          "numero": 2,
+          "paga": true,
+          "valorParcela": 65,
+          "vencimento": "2025-09-10",
+          "dataPagamento": "2025-09-13"
+        }
+      ],
+      "atrasado": true,
+      "finalizada": true
+    },
+    {
+      "titulo": "VENDA FINALIZADA ",
+      "idCliente": "98ea9f4a-d02d-4235-bfb5-e08dc9feaab0",
+      "nomeCliente": "Laisa ",
+      "obsCliente": "",
+      "categoria": "Roupas",
+      "produto": [
+        "01 PZ1/12 - 200,00",
+        "01 GJ4/12 - 65,00"
+      ],
+      "valor": "267.00",
+      "valorEntrada": "0",
+      "number": "212",
+      "talao": "18075",
+      "parcelas": "3",
+      "vencimento": "2025-08-20",
+      "proxvencimento": "2025-06-20",
+      "valorParcela": 89,
+      "pagoAvista": false,
+      "data": "2025-06-11T16:40:03.156Z",
+      "parcelasDetalhes": [
+        {
+          "numero": 1,
+          "paga": true,
+          "valorParcela": 89,
+          "vencimento": "2025-06-20",
+          "dataPagamento": "2025-07-20"
+        },
+        {
+          "numero": 2,
+          "paga": true,
+          "valorParcela": 89,
+          "vencimento": "2025-07-20",
+          "dataPagamento": "2025-08-18"
+        },
+        {
+          "numero": 3,
+          "paga": true,
+          "valorParcela": 89,
+          "vencimento": "2025-08-20",
+          "dataPagamento": "2025-09-13"
+        }
+      ],
+      "atrasado": true,
+      "finalizada": true
+    },
+    {
+      "titulo": "Testando fev",
+      "idCliente": "37752b7e-6330-49f2-be80-184fb4b2dd82",
+      "nomeCliente": "Matheus teste",
+      "obsCliente": "Teste",
+      "categoria": "Eletrônicos",
+      "produto": [
+        "T1"
+      ],
+      "valor": "120",
+      "desconto": "50",
+      "valorEntrada": "20",
+      "number": "67",
+      "talao": "6277667266",
+      "parcelas": "4",
+      "vencimento": "2026-04-29",
+      "proxvencimento": "2026-01-29",
+      "valorParcela": 12.5,
+      "pagoAvista": false,
+      "data": "2026-01-29",
+      "parcelasDetalhes": [
+        {
+          "numero": 1,
+          "paga": true,
+          "valorParcela": 12,
+          "vencimento": "2026-01-29",
+          "dataPagamento": "2025-09-09"
+        },
+        {
+          "numero": 2,
+          "paga": true,
+          "valorParcela": 12,
+          "vencimento": "2026-02-28",
+          "dataPagamento": "2025-09-09"
+        },
+        {
+          "numero": 3,
+          "paga": true,
+          "valorParcela": 12,
+          "vencimento": "2026-03-29",
+          "dataPagamento": "2025-09-13"
+        },
+        {
+          "numero": 4,
+          "paga": true,
+          "valorParcela": 12.5,
+          "vencimento": "2026-04-29",
+          "dataPagamento": "2025-09-19"
+        }
+      ],
+      "atrasado": false,
+      "finalizada": true
+    }
+  ]
+}
